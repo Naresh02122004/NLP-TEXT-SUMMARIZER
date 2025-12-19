@@ -1,0 +1,5 @@
+{
+  "name": "LuminaScribe - AI Summarizer",
+  "description": "A high-performance NLP tool powered by Gemini 3 Flash to transform long-form content into concise, actionable summaries with multi-format support and intelligent key-point extraction.",
+  "requestFramePermissions": []
+}
